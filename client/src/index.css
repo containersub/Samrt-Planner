@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-font-1: "Roboto", sans-serif;
+  --font-font-2: "Montserrat", sans-serif;
+  --font-font-3: "Lobster", sans-serif;
+  --font-font-4: "Google Sans Flex", sans-serif;
+  --font-font-5: "Nunito", sans-serif;
+  --font-font-6: "SN Pro", sans-serif;
+  --font-font-7: "Inter", sans-serif;
+  --font-font-8: "EB Garamond", serif;
+  --font-font-9: "Cormorant Garamond", serif;
+}
